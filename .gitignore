@@ -1,0 +1,8 @@
+private-data/
+node_modules/
+.env
+.env.*
+.dev.vars
+.wrangler/
+*.zip
+*.rar
